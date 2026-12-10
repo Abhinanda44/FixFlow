@@ -1,0 +1,45 @@
+.request-table {
+  min-width: 700px;
+}
+.request-table td {
+  font-size: 11px;
+  color: #66738a;
+}
+.request-table-title {
+  display: block;
+  max-width: 270px;
+  color: #263550;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.request-table td small {
+  display: block;
+  color: #a0a8b5;
+  font-size: 9px;
+  margin-top: 4px;
+}
+.table-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  color: #77839a;
+}
+.row-action {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  color: #7c8aa1;
+  cursor: pointer;
+}
+.row-action:hover {
+  color: var(--blue);
+  background: #f4f7ff;
+  border-color: #d9e2fa;
+}

@@ -1,0 +1,217 @@
+.work-order-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(270px, 0.78fr);
+  gap: 16px;
+  align-items: start;
+}
+.wo-detail-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.wo-detail-icon {
+  width: 34px;
+  height: 34px;
+  background: #edf2ff;
+  color: #4164cd;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  margin-right: 3px;
+}
+.work-order-overview > p {
+  font-size: 11px;
+  color: #69768c;
+  line-height: 1.7;
+  margin: 15px 0 17px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #eff1f5;
+}
+.wo-detail-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.wo-detail-facts > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.wo-detail-facts svg {
+  color: #8d99ac;
+  margin-top: 2px;
+  flex: none;
+}
+.wo-detail-facts small,
+.wo-detail-facts b {
+  display: block;
+}
+.wo-detail-facts small {
+  font-size: 8px;
+  color: #9ba4b2;
+  margin-bottom: 5px;
+}
+.wo-detail-facts b {
+  font-size: 9px;
+  color: #495873;
+  line-height: 1.4;
+}
+.work-instructions .section-title,
+.work-progress .section-title {
+  margin-bottom: 13px;
+}
+.instruction-copy {
+  font-size: 10px;
+  line-height: 1.6;
+  color: #66738a;
+  background: #f8f9fc;
+  border-radius: 9px;
+  padding: 12px;
+}
+.existing-work-note {
+  margin-top: 12px;
+  border-left: 2px solid #6480d7;
+  padding: 8px 10px;
+  background: #f7f9ff;
+}
+.existing-work-note b {
+  font-size: 9px;
+}
+.existing-work-note p {
+  font-size: 9px;
+  color: #758199;
+  line-height: 1.5;
+  margin: 5px 0 0;
+}
+.work-actions .section-title {
+  margin-bottom: 14px;
+}
+.work-action-buttons {
+  display: grid;
+  gap: 8px;
+}
+.work-action-buttons .btn {
+  width: 100%;
+  justify-content: center;
+}
+.already-complete {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px;
+  border-radius: 8px;
+  background: #edf7f1;
+  color: #368563;
+  font-size: 10px;
+}
+.completion-notes {
+  margin-top: 16px;
+}
+.completion-notes > span {
+  font-size: 9px;
+}
+.completion-notes > span small {
+  color: #a1a9b6;
+  font-weight: 400;
+}
+.completion-notes .textarea {
+  min-height: 86px;
+  font-size: 10px;
+}
+.photo-capture {
+  margin-top: 12px;
+}
+.photo-capture label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px;
+  border: 1px dashed #dce2eb;
+  border-radius: 9px;
+  cursor: pointer;
+  color: #6480c7;
+}
+.photo-capture label span {
+  display: grid;
+  gap: 4px;
+}
+.photo-capture label b {
+  font-size: 9px;
+}
+.photo-capture label small {
+  font-size: 8px;
+  color: #9ba5b4;
+}
+.job-photo-preview {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 9px;
+  font-size: 8px;
+  color: #7e899c;
+}
+.job-photo-preview img {
+  width: 38px;
+  height: 34px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.assignment-card .section-title {
+  margin-bottom: 15px;
+}
+.assignment-card .section-title h2 {
+  font-size: 12px;
+}
+.assigned-tech {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 0 13px;
+  border-bottom: 1px solid #f0f2f6;
+}
+.assigned-tech b,
+.assigned-tech small {
+  display: block;
+}
+.assigned-tech b {
+  font-size: 10px;
+}
+.assigned-tech small {
+  font-size: 8px;
+  color: #9ba4b1;
+  margin-top: 4px;
+}
+.assignment-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f2f6;
+  font-size: 8px;
+}
+.assignment-detail:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.assignment-detail span {
+  color: #929cad;
+}
+.assignment-detail b {
+  color: #4e5d75;
+}
+@media (max-width: 850px) {
+  .work-order-detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .work-order-detail-grid aside {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 580px) {
+  .wo-detail-facts {
+    grid-template-columns: 1fr;
+  }
+  .work-order-detail-grid aside {
+    grid-template-columns: 1fr;
+  }
+}

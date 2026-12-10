@@ -1,0 +1,63 @@
+.stat-card {
+  padding: 17px 18px 15px;
+  min-width: 0;
+}
+.stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #657189;
+  font-size: 12px;
+  font-weight: 600;
+}
+.stat-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stat-blue {
+  background: #edf2ff;
+  color: #315bd0;
+}
+.stat-teal {
+  background: #e8f7f4;
+  color: #218d84;
+}
+.stat-amber {
+  background: #fff5e2;
+  color: #bb791a;
+}
+.stat-red {
+  background: #fff0ef;
+  color: #c74d51;
+}
+.stat-value {
+  font:
+    700 26px/1.2 Manrope,
+    sans-serif;
+  letter-spacing: -0.04em;
+  margin: 9px 0 7px;
+}
+.stat-foot {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #9aa3b2;
+  font-size: 10px;
+}
+.change-up,
+.change-down {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 700;
+}
+.change-up {
+  color: #258157;
+}
+.change-down {
+  color: #c74d51;
+}

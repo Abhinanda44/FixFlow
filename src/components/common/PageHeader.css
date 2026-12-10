@@ -1,0 +1,14 @@
+.page-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+@media (max-width: 780px) {
+  .page-heading-actions {
+    width: 100%;
+  }
+  .page-heading-actions .btn {
+    flex: 1;
+  }
+}

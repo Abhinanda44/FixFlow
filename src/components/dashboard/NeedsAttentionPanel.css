@@ -1,0 +1,78 @@
+.attention-panel {
+  padding: 4px 18px;
+}
+.attention-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 0;
+  border-bottom: 1px solid #f0f2f6;
+}
+.attention-row:last-child {
+  border-bottom: 0;
+}
+.attention-icon {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  flex: none;
+}
+.attention-blue {
+  color: #3862cf;
+  background: #edf2ff;
+}
+.attention-red {
+  color: #be4d50;
+  background: #fff0ef;
+}
+.attention-amber {
+  color: #b97816;
+  background: #fff5e2;
+}
+.attention-violet {
+  color: #7163bd;
+  background: #f2efff;
+}
+.attention-teal {
+  color: #228b80;
+  background: #e8f7f4;
+}
+.attention-copy {
+  min-width: 0;
+  flex: 1;
+}
+.attention-copy b,
+.attention-copy small {
+  display: block;
+}
+.attention-copy b {
+  font-size: 10px;
+}
+.attention-copy small {
+  font-size: 9px;
+  color: #9aa3b1;
+  margin-top: 4px;
+}
+.attention-count {
+  width: 22px;
+  text-align: center;
+  font-size: 11px;
+  color: #a2aab7;
+}
+.attention-count.has-items {
+  color: #273854;
+}
+.attention-action {
+  width: 25px;
+  height: 25px;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  color: #9aa3b1;
+}
+.attention-action:hover {
+  background: #edf2ff;
+  color: var(--blue);
+}

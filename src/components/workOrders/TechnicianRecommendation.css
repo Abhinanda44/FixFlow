@@ -1,0 +1,85 @@
+.recommend-list {
+  display: grid;
+  gap: 9px;
+}
+.recommend-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 9px 10px;
+  background: #f6f8ff;
+  border-radius: 8px;
+  color: #6f7b94;
+  font-size: 9px;
+  line-height: 1.5;
+}
+.recommend-note svg {
+  color: #6e72d2;
+  flex: none;
+}
+.recommend-empty {
+  margin: 4px 0;
+  color: #8994a6;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.recommend-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  position: relative;
+}
+.recommend-card:hover,
+.recommend-card.selected {
+  border-color: #aebff0;
+  background: #f9faff;
+}
+.recommend-person {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+}
+.recommend-person b {
+  font-size: 10px;
+}
+.recommend-person small,
+.recommend-person em {
+  font-size: 9px;
+  color: #8994a6;
+  font-style: normal;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.recommend-person em {
+  color: #657590;
+}
+.recommend-score {
+  text-align: center;
+  background: #f1f6f4;
+  color: #26815e;
+  border-radius: 7px;
+  padding: 5px 7px;
+}
+.recommend-score b,
+.recommend-score small {
+  display: block;
+}
+.recommend-score b {
+  font-size: 11px;
+}
+.recommend-score small {
+  font-size: 8px;
+  color: #6b9a86;
+}
+.recommend-check {
+  color: var(--blue);
+}

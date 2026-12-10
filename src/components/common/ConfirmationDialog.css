@@ -1,0 +1,12 @@
+.confirmation-body > p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #6f7b90;
+  margin: 0;
+}
+.confirmation-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}

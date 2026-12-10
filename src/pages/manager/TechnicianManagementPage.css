@@ -1,0 +1,239 @@
+.team-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  border: 1px solid #e9edf4;
+  border-radius: 12px;
+  background: #fff;
+  margin-bottom: 17px;
+}
+.team-summary-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: #edf2ff;
+  color: #4166cf;
+  display: grid;
+  place-items: center;
+}
+.team-summary b,
+.team-summary small {
+  display: block;
+}
+.team-summary b {
+  font-size: 12px;
+}
+.team-summary small {
+  font-size: 9px;
+  color: #8e99aa;
+  margin-top: 4px;
+}
+.team-summary-sep {
+  width: 1px;
+  height: 35px;
+  background: #e9edf2;
+  margin: 0 9px 0 auto;
+}
+.team-work-total b {
+  font:
+    700 18px Manrope,
+    sans-serif;
+}
+.team-work-total small {
+  font-size: 8px;
+}
+.tech-directory {
+  overflow: hidden;
+}
+.tech-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.tech-toolbar .search-bar {
+  max-width: 360px;
+  flex: 1;
+}
+.availability-filter {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #8390a4;
+  font-size: 9px;
+}
+.availability-filter .select {
+  min-height: 36px;
+  width: auto;
+  min-width: 140px;
+  font-size: 10px;
+}
+.tech-grid {
+  padding: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+.tech-card {
+  border: 1px solid #e9edf3;
+  border-radius: 12px;
+  padding: 16px;
+  transition:
+    box-shadow 0.16s,
+    transform 0.16s;
+}
+.tech-card:hover {
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-1px);
+}
+.tech-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.tech-card-head .icon-button {
+  width: 31px;
+  height: 31px;
+}
+.tech-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+.tech-name-row h3 {
+  font-size: 13px;
+  margin: 0 0 3px;
+}
+.tech-name-row > div > small {
+  font-size: 8px;
+  color: #9ca5b3;
+}
+.tech-name-row .status-badge {
+  font-size: 8px;
+  padding: 5px 7px;
+}
+.tech-contact {
+  display: grid;
+  gap: 7px;
+}
+.tech-contact span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: #758198;
+  font-size: 9px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tech-contact svg {
+  color: #9aa5b4;
+  flex: none;
+}
+.tech-skills-label {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #a0a9b7;
+  margin: 15px 0 7px;
+}
+.tech-skills {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  min-height: 25px;
+}
+.tech-skills span {
+  font-size: 8px;
+  border-radius: 6px;
+  padding: 5px 7px;
+  background: #f3f6fa;
+  color: #65728a;
+}
+.tech-load-head {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  font-size: 9px;
+  color: #8591a4;
+}
+.tech-load-head b {
+  color: #4c5a72;
+}
+.tech-load-head small {
+  color: #a1aab7;
+  font-weight: 400;
+}
+.tech-load-track {
+  height: 5px;
+  background: #edf0f5;
+  border-radius: 8px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+.tech-load-track i {
+  height: 100%;
+  display: block;
+  background: #6480d8;
+  border-radius: 8px;
+}
+.tech-edit-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: 0;
+  background: none;
+  color: #4c68bf;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 12px 0 0;
+  cursor: pointer;
+}
+.tech-modal-form {
+  display: grid;
+  gap: 13px;
+}
+.tech-modal-form .form-field > span {
+  font-size: 10px;
+}
+.tech-modal-form .form-field small {
+  font-weight: 400;
+  color: #9da5b3;
+}
+.tech-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  border-top: 1px solid #f0f2f6;
+  padding-top: 14px;
+  margin-top: 4px;
+}
+@media (max-width: 1050px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+  .tech-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .tech-toolbar .search-bar {
+    max-width: none;
+  }
+  .availability-filter {
+    display: grid;
+  }
+  .availability-filter .select {
+    width: 100%;
+  }
+}

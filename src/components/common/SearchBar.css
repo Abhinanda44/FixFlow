@@ -1,0 +1,36 @@
+.search-bar {
+  height: 40px;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+  color: #8b96a8;
+}
+.search-bar:focus-within {
+  border-color: #91a9e9;
+  box-shadow: 0 0 0 3px rgba(37, 86, 216, 0.07);
+}
+.search-bar input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+}
+.search-bar input::placeholder {
+  color: #a4adbb;
+}
+.search-bar button {
+  border: 0;
+  background: none;
+  color: #929bad;
+  display: flex;
+  cursor: pointer;
+  padding: 2px;
+}

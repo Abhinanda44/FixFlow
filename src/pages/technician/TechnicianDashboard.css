@@ -1,0 +1,232 @@
+.tech-day-chip {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 11px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: #64728a;
+  font-size: 10px;
+}
+.tech-day-chip svg {
+  color: #607bd0;
+}
+.technician-stats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.technician-dash-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(270px, 0.75fr);
+  gap: 17px;
+  align-items: start;
+}
+.tech-work-panel {
+  overflow: hidden;
+}
+.tech-work-heading {
+  padding: 19px 19px 14px;
+  border-bottom: 1px solid var(--line);
+}
+.tech-work-heading h2 {
+  font-size: 15px;
+  margin: 0 0 5px;
+}
+.tech-work-heading p {
+  font-size: 9px;
+  color: #8f9aab;
+  margin: 0;
+}
+.tech-tabs {
+  display: flex;
+  gap: 4px;
+  margin-top: 15px;
+  overflow-x: auto;
+}
+.tech-tabs button {
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #8994a6;
+  padding: 7px 10px;
+  font-size: 9px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.tech-tabs button.active {
+  color: #315bd0;
+  background: #eef2ff;
+  font-weight: 700;
+}
+.work-order-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  padding: 14px;
+}
+.tech-side-stack {
+  display: grid;
+  gap: 13px;
+}
+.tech-priority-card {
+  background: #fff;
+  border: 1px solid #f0e3d5;
+  border-radius: 13px;
+  padding: 15px;
+}
+.priority-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.priority-card-head > span {
+  width: 29px;
+  height: 29px;
+  border-radius: 8px;
+  background: #fff3e5;
+  color: #be7b24;
+  display: grid;
+  place-items: center;
+}
+.priority-card-head > div {
+  flex: 1;
+}
+.priority-card-head b,
+.priority-card-head small {
+  display: block;
+}
+.priority-card-head b {
+  font-size: 10px;
+}
+.priority-card-head small {
+  font-size: 8px;
+  color: #9ca5b2;
+  margin-top: 3px;
+}
+.priority-card-head strong {
+  color: #b77319;
+  font-size: 13px;
+}
+.priority-task {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  border-top: 1px solid #f4eee6;
+  padding: 11px 0 0;
+  margin-top: 11px;
+}
+.priority-task-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d67b43;
+  flex: none;
+  margin-top: 3px;
+}
+.priority-task > div {
+  flex: 1;
+  min-width: 0;
+}
+.priority-task b,
+.priority-task small {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.priority-task b {
+  font-size: 9px;
+}
+.priority-task small {
+  font-size: 8px;
+  color: #9a907f;
+  margin-top: 4px;
+}
+.priority-task > span:last-child {
+  font-size: 8px;
+  color: #9a907f;
+  white-space: nowrap;
+}
+.no-priority {
+  font-size: 9px;
+  color: #909bad;
+  line-height: 1.5;
+  margin: 13px 0 0;
+}
+.tech-load-card {
+  padding: 17px;
+}
+.tech-load-number {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 15px 0 10px;
+}
+.tech-load-number b {
+  font: 700 26px Manrope;
+}
+.tech-load-number span {
+  font-size: 9px;
+  color: #8d99aa;
+}
+.tech-load-bar {
+  height: 7px;
+  background: #edf0f5;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.tech-load-bar i {
+  display: block;
+  height: 100%;
+  background: #5577d8;
+  border-radius: 9px;
+}
+.tech-load-foot {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 9px;
+  font-size: 8px;
+  color: #97a0af;
+}
+.tech-load-foot b {
+  color: #54627a;
+}
+.tech-safety-note {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f1f7f4;
+  border: 1px solid #e3f0e9;
+}
+.tech-safety-note span {
+  color: #388567;
+}
+.tech-safety-note p {
+  margin: 0;
+  color: #6f897d;
+  font-size: 9px;
+  line-height: 1.5;
+}
+@media (max-width: 1000px) {
+  .technician-dash-layout {
+    grid-template-columns: 1fr;
+  }
+  .tech-side-stack {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tech-safety-note {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 680px) {
+  .work-order-grid {
+    grid-template-columns: 1fr;
+  }
+  .tech-side-stack {
+    grid-template-columns: 1fr;
+  }
+  .tech-safety-note {
+    grid-column: auto;
+  }
+}

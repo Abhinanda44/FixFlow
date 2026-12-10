@@ -1,0 +1,138 @@
+.requester-dashboard-grid {
+  align-items: start;
+}
+.requester-status-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: -10px 0 22px;
+}
+.requester-status-strip span {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-size: 10px;
+  color: #68758b;
+}
+.requester-status-strip b {
+  color: #233756;
+  margin-left: 3px;
+}
+.requester-update-list {
+  display: grid;
+  gap: 10px;
+}
+.requester-update {
+  border: 1px solid #eef1f6;
+  border-radius: 10px;
+  padding: 10px 11px;
+  background: #fbfcfe;
+}
+.requester-update.is-unread {
+  border-color: #dce6fb;
+  background: #f5f8ff;
+}
+.requester-update b {
+  font-size: 10px;
+}
+.requester-update p {
+  color: #65738a;
+  font-size: 10px;
+  line-height: 1.5;
+  margin: 4px 0 0;
+}
+.requester-update small {
+  display: block;
+  color: #9aa3b2;
+  font-size: 9px;
+  margin-top: 5px;
+}
+.quick-guide .section-title {
+  margin-bottom: 18px;
+}
+.journey-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+}
+.journey-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #e2e7ef;
+  display: grid;
+  place-items: center;
+  color: #94a0b1;
+  font-size: 9px;
+  flex: none;
+}
+.journey-num.done {
+  border-color: #d6eee4;
+  background: #eaf7ef;
+  color: #338562;
+}
+.journey-step b,
+.journey-step small {
+  display: block;
+}
+.journey-step b {
+  font-size: 10px;
+}
+.journey-step small {
+  font-size: 9px;
+  color: #919cad;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.requester-updates .section-title h2 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.requester-updates .section-title h2 svg {
+  color: #8491a7;
+}
+.update-count {
+  font-size: 9px;
+  color: #4a66be;
+  background: #edf2ff;
+  padding: 5px 7px;
+  border-radius: 20px;
+}
+.requester-update {
+  display: flex;
+  gap: 9px;
+  padding: 10px 0;
+  border-top: 1px solid #f0f2f6;
+}
+.update-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4871dc;
+  margin: 4px 0 0 3px;
+  flex: none;
+}
+.muted-dot {
+  background: #c1cad8;
+}
+.requester-update b,
+.requester-update small,
+.requester-update time {
+  display: block;
+}
+.requester-update b {
+  font-size: 10px;
+}
+.requester-update small {
+  font-size: 9px;
+  color: #758199;
+  margin-top: 3px;
+}
+.requester-update time {
+  font-size: 8px;
+  color: #a6adba;
+  margin-top: 5px;
+}

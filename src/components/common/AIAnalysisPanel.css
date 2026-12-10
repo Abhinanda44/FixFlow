@@ -1,0 +1,125 @@
+.ai-analysis {
+  border: 1px solid #dce6fb;
+  border-radius: 13px;
+  padding: 16px;
+  background: linear-gradient(135deg, #f7f9ff 0%, #fbfdff 75%);
+  display: grid;
+  gap: 14px;
+}
+.ai-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.ai-title > span {
+  width: 31px;
+  height: 31px;
+  border-radius: 9px;
+  background: #e9edff;
+  color: #6968d7;
+  display: grid;
+  place-items: center;
+}
+.ai-title b,
+.ai-title small {
+  display: block;
+}
+.ai-title b {
+  font-size: 12px;
+}
+.ai-title small {
+  font-size: 9px;
+  color: #8793aa;
+  margin-top: 3px;
+}
+.ai-suggestion-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+}
+.ai-suggestion-grid label {
+  display: grid;
+  gap: 6px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #64718a;
+}
+.ai-suggestion-grid .select {
+  min-height: 36px;
+  padding: 7px 9px;
+  font-size: 11px;
+}
+.ai-extracted {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  padding: 10px 11px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #edf0f7;
+  font-size: 10px;
+}
+.ai-extracted b {
+  color: #69758c;
+  white-space: nowrap;
+}
+.ai-extracted span {
+  color: #33435f;
+}
+.ai-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.ai-two-col h4 {
+  font-size: 10px;
+  color: #53617a;
+  margin: 0 0 7px;
+}
+.ai-line {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  font-size: 9px;
+  color: #748198;
+  line-height: 1.45;
+  margin: 5px 0;
+}
+.ai-line svg {
+  color: #33856d;
+  flex: none;
+  margin-top: 1px;
+}
+.ai-line.missing svg {
+  color: #c28a28;
+}
+.ai-disclaimer {
+  border-top: 1px solid #e7ebf4;
+  padding-top: 10px;
+  color: #929cb0;
+  font-size: 9px;
+  line-height: 1.45;
+}
+@media (max-width: 560px) {
+  .ai-suggestion-grid,
+  .ai-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ai-urgency-note {
+  display: grid;
+  gap: 4px;
+  padding: 9px 11px;
+  border-left: 2px solid #a8b0e8;
+  border-radius: 0 7px 7px 0;
+  background: #fff;
+  font-size: 9px;
+}
+.ai-urgency-note b {
+  color: #5c6686;
+}
+.ai-urgency-note span {
+  color: #8290a5;
+  line-height: 1.5;
+}

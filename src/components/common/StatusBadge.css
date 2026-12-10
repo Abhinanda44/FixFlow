@@ -1,0 +1,38 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: max-content;
+  border-radius: 99px;
+  padding: 5px 9px;
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.status-badge i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.tone-success {
+  color: #268256;
+  background: #eaf7ef;
+}
+.tone-info {
+  color: #315ac1;
+  background: #edf2ff;
+}
+.tone-danger {
+  color: #b84246;
+  background: #fff0ef;
+}
+.tone-warning {
+  color: #a96b11;
+  background: #fff5e2;
+}
+.tone-neutral {
+  color: #69758a;
+  background: #f0f2f6;
+}

@@ -1,0 +1,59 @@
+.activity-feed {
+  display: grid;
+}
+.activity-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 0;
+  min-height: 62px;
+}
+.activity-item:not(:last-child):after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 40px;
+  bottom: 0;
+  width: 1px;
+  background: #e9edf3;
+}
+.activity-item .avatar {
+  z-index: 1;
+}
+.activity-marker {
+  position: absolute;
+  left: 24px;
+  top: 28px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #edf2ff;
+  color: #315bd0;
+  border: 2px solid white;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+}
+.activity-copy {
+  padding-top: 2px;
+  min-width: 0;
+}
+.activity-copy p {
+  font-size: 10px;
+  line-height: 1.5;
+  margin: 0;
+  color: #8590a1;
+}
+.activity-copy b {
+  color: #3e4c64;
+}
+.activity-copy strong {
+  color: #4b5a73;
+}
+.activity-copy time {
+  display: block;
+  font-size: 9px;
+  color: #a3abb8;
+  margin-top: 5px;
+}

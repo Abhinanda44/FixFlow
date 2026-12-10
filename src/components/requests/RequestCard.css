@@ -1,0 +1,68 @@
+.request-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #f0f2f6;
+  min-width: 0;
+}
+.request-card:last-child {
+  border-bottom: 0;
+}
+.request-card:hover .request-card-title {
+  color: var(--blue);
+}
+.request-card-mark {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  background: #f1f5ff;
+  color: #5370c6;
+  border-radius: 9px;
+  flex: none;
+}
+.request-card-main {
+  min-width: 0;
+  flex: 1;
+}
+.request-card-title {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 5px;
+  transition: color 0.14s;
+}
+.request-card-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: #9aa3b2;
+  font-size: 10px;
+  flex-wrap: wrap;
+}
+.request-card-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.request-card-state {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+}
+@media (max-width: 650px) {
+  .request-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .request-card-state {
+    margin-left: 43px;
+  }
+  .request-card-meta {
+    gap: 7px;
+  }
+}

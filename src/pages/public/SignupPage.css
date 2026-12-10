@@ -1,0 +1,64 @@
+.signup-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f3f6ff, #fbfcff 55%, #eef8f6);
+  padding: 22px 6%;
+}
+.signup-top {
+  max-width: 1050px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.signup-top > span {
+  font-size: 10px;
+  color: #8a95a8;
+}
+.signup-top > span a {
+  color: #315bd0;
+  font-weight: 700;
+  margin-left: 4px;
+}
+.signup-card {
+  width: min(100%, 500px);
+  margin: 48px auto;
+  background: #fff;
+  border: 1px solid #edf0f5;
+  border-radius: 17px;
+  box-shadow: 0 14px 50px rgba(37, 61, 109, 0.08);
+  padding: 31px 36px;
+}
+.signup-card .auth-heading {
+  margin-bottom: 23px;
+}
+.signup-form {
+  display: grid;
+  gap: 14px;
+}
+.signup-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.signup-note {
+  text-align: center;
+  color: #a0a8b6;
+  font-size: 9px;
+  line-height: 1.5;
+  margin: 17px 4px 0;
+}
+@media (max-width: 600px) {
+  .signup-page {
+    padding: 17px;
+  }
+  .signup-card {
+    margin: 27px auto;
+    padding: 25px 19px;
+  }
+  .signup-two {
+    grid-template-columns: 1fr;
+  }
+  .signup-top {
+    gap: 15px;
+  }
+}

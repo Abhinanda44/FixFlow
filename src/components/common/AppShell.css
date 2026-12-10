@@ -1,0 +1,28 @@
+.workspace {
+  min-height: 100vh;
+  background: var(--canvas);
+}
+.workspace-main {
+  min-height: 100vh;
+  margin-left: var(--sidebar-width);
+  min-width: 0;
+}
+.workspace-data-error {
+  padding: 10px 26px;
+  background: var(--red-soft);
+  border-bottom: 1px solid #f3cdcb;
+  color: #9d3438;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.app-content {
+  width: 100%;
+}
+@media (max-width: 900px) {
+  .workspace-main {
+    margin-left: 0;
+  }
+  .workspace-data-error {
+    padding: 10px 18px;
+  }
+}
